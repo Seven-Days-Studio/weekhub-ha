@@ -13,3 +13,5 @@ Thank you for your interest in WeekHub! Stay tuned.
 — Timothy, WeekHub developer
 
 **Support and enquiries:** [weekhub.au@gmail.com](mailto:weekhub.au@gmail.com)
+
+**Follow development:** [Seven Days Studio – WeekHub on Facebook](https://www.facebook.com/profile.php?id=61597684575035)
