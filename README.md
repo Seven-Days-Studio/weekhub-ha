@@ -1,5 +1,15 @@
 # WeekHub – Coming Soon
 
+**Introducing WeekHub.**
+
+Seven letters.  
+Seven colours.  
+Seven days to make life simpler.
+
+**Welcome to WeekHub, by Seven Days Studio.**
+
+*All of life, in one hub.*
+
 WeekHub - Family Calendar Integration for Home Assistant
 
 WeekHub is an independent Android app focused on making everyday household organisation simpler and more accessible.
