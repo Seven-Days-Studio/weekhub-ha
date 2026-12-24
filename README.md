@@ -11,3 +11,5 @@ Further details, development updates and early testing opportunities will be ann
 Thank you for your interest in WeekHub! Stay tuned.
 
 — Timothy, WeekHub developer
+
+**Support and enquiries:** [weekhub.au@gmail.com](mailto:weekhub.au@gmail.com)
